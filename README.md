@@ -1,6 +1,10 @@
-# ArchiSteamFarm — Kodaence edition
+# ArchiSteamFarm — modified by KODAENCE
 
-> Fork of [JustArchiNET/ArchiSteamFarm](https://github.com/JustArchiNET/ArchiSteamFarm) (Apache 2.0) with extra tools in [`kodaence/`](kodaence/README.md). See [NOTICE-KODAENCE.md](NOTICE-KODAENCE.md). Unofficial; not supported by the upstream authors.
+**All credit for ArchiSteamFarm (ASF) goes to its original author, [JustArchi / JustArchiNET](https://github.com/JustArchiNET), and its contributors.** ASF is licensed under the Apache License 2.0 (see [LICENSE.txt](LICENSE.txt)). I don't own it — this is an unofficial modification by **KODAENCE**, not affiliated with or supported by the original authors. Go and star the original: https://github.com/JustArchiNET/ArchiSteamFarm
+
+**What KODAENCE added:** a simple Windows control panel (`KODAENCE.bat`), config templates and a random game idler — all in [`kodaence/`](kodaence/README.md). The ASF source itself is unmodified. Details: [NOTICE-KODAENCE.md](NOTICE-KODAENCE.md).
+
+**Quick start:** extract the folder, double-click `KODAENCE.bat`, type your Steam login, click *Start ASF*. Your password is never stored — ASF asks for it in its own window.
 
 ---
 

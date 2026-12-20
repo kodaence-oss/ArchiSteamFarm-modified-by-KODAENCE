@@ -1,21 +1,19 @@
-# Kodaence ASF extras
+# KODAENCE tools for ArchiSteamFarm
 
-Tools that sit next to [ArchiSteamFarm](https://github.com/JustArchiNET/ArchiSteamFarm):
-fast config templates, a Windows launcher, and a random game idler. **No credentials are included.**
+Original ArchiSteamFarm by [JustArchiNET](https://github.com/JustArchiNET/ArchiSteamFarm) (Apache 2.0) — all credit to the original author. These tools are modifications by KODAENCE.
 
-## Setup
-1. Install the [.NET SDK](https://dotnet.microsoft.com/download) (and Python 3 for the idler).
-2. Copy `config/MyBot.json.example` to `config/MyBot.json`, set `SteamLogin` to **your** Steam login name.
-   Copy `config/ASF.json.example` to `config/ASF.json`.
-3. Run `start-asf.bat` (builds on first run). Enter your Steam password and Steam Guard code **in the ASF window** when asked.
-   Never put your password in a file you commit.
-4. Copy `games.example.txt` to `games.txt` and list your app IDs, then run `start-idler.bat` in a second window.
+## Easy mode (recommended)
+1. Install **Python 3** from https://www.python.org/downloads/ (tick *Add python.exe to PATH*) and the **.NET SDK** from https://dotnet.microsoft.com/download (needed once, to build ASF).
+2. Double-click **`KODAENCE.bat`** in the main folder.
+3. Type your Steam login name and click **Start ASF**. The first start builds ASF (a few minutes). ASF then opens its own window — type your **password and Steam Guard code there**. They are never typed into or saved by the control panel.
+4. Optional: use **Random idler** to cycle random groups of games (up to 32 at once) with random timers. Put your app IDs in a list (one per line) with *Edit list*.
 
-## Idler options
-`python idler.py --bot MyBot --games games.txt --min 1 --max 60 --group-min 5 --group-max 32`
-Games are shuffled and cycled in groups (Steam max 32 at once) with random timers. If you set `IPCPassword`, pass `--password`.
+Your login name and settings are saved in `kodaence/gui-settings.json` (git-ignored; contains no password).
 
 ## Notes
 - ASF farms cards and idles games; it does not unlock achievements.
-- Your `config/*.json`, `games.txt` and any ASF `build/`, `logs/`, `*.db` files are git-ignored so they never get published.
-- Use at your own risk; rapid status changes can be throttled by Steam. Not affiliated with Valve or JustArchiNET.
+- The web interface (ASF-ui) is not part of the source download, so `localhost:1242` shows nothing in a browser. The control panel doesn't need it.
+- Rapid status changes can be throttled by Steam. Use at your own risk.
+
+## Advanced / command line
+`start-asf.bat`, `start-idler.bat`, `idler.py` and the `config/*.example` files are the manual way (see comments inside). Copy `config/MyBot.json.example` to `config/MyBot.json` and put **your** login in it — never commit it (it is git-ignored).

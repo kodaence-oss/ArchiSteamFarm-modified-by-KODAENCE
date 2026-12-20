@@ -764,3 +764,5 @@ build/
 logs/
 *.db
 *.bin
+kodaence/gui-settings.json
+__pycache__/
