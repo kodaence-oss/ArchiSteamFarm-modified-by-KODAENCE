@@ -1,0 +1,6 @@
+{
+  "Enabled": true,
+  "SteamLogin": "YOUR_STEAM_LOGIN_NAME",
+  "HoursUntilCardDrops": 3,
+  "FarmingPreferences": 256
+}

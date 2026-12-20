@@ -1,0 +1,4 @@
+# One Steam app ID per line. Replace with your own list.
+10
+730
+570
