@@ -766,3 +766,4 @@ logs/
 *.bin
 kodaence/gui-settings.json
 __pycache__/
+KODAENCE.exe

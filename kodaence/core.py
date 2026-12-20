@@ -6,8 +6,12 @@ Nothing here stores or transmits a Steam password: ASF asks for it in its own co
 import json, os, random, shutil, socket, subprocess, sys, threading, time, urllib.request
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent                       # repository root
+if getattr(sys, "frozen", False):        # running as KODAENCE.exe placed in the repo root
+    ROOT = Path(sys.executable).resolve().parent
+    HERE = ROOT / "kodaence"
+else:
+    HERE = Path(__file__).resolve().parent
+    ROOT = HERE.parent                   # repository root
 BUILD = ROOT / "build"                   # where ASF gets built (git-ignored)
 CSPROJ = ROOT / "ArchiSteamFarm" / "ArchiSteamFarm.csproj"
 SETTINGS_FILE = HERE / "gui-settings.json"   # git-ignored; holds the username only, never a password
